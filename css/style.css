@@ -603,6 +603,9 @@ dialog[open] { animation: dialog-in 0.25s ease; }
 }
 .zoom:hover { border-color: var(--line); }
 .zoom img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+/* Charts and plots: show the whole figure instead of cropping it */
+.zoom.plot img { object-fit: contain; background: #fff; }
+.zoom.wide img { aspect-ratio: 16 / 9; }
 .modal-caption {
   margin-top: 0.75rem;
   color: var(--muted);
