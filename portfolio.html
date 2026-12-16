@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Engineering portfolio of Thomas Joubran: remote sensing and GIS, embedded systems, mechanical design, digital preservation, and fabrication.">
+  <meta name="description" content="Engineering portfolio of Thomas Joubran: spacecraft design, aerodynamics, remote sensing and GIS, embedded systems, mechanical design, digital preservation, and fabrication.">
   <meta name="theme-color" content="#000000">
   <title>Portfolio | Thomas Joubran</title>
   <link rel="stylesheet" href="css/style.css">
@@ -27,7 +27,7 @@
     <section class="page-hero">
       <p class="eyebrow">Detailed project work</p>
       <h1>Engineering Portfolio</h1>
-      <p>Selected work across remote sensing, embedded systems, mechanical design, digital preservation, and hands-on fabrication.</p>
+      <p>Selected work across spacecraft design, aerodynamics, remote sensing, embedded systems, mechanical design, digital preservation, and hands-on fabrication.</p>
     </section>
 
     <figure class="banner">
@@ -46,19 +46,47 @@
 
     <section class="prose">
       <h2>A note before the projects</h2>
-      <p>Some of these were assigned, some were team projects, and others began as hands-on work for communities I care about. They cover different ground: preserving a century-spanning archive, running an embedded system in perpetuity, designing something to fail safely, cleaning a messy multi-year dataset, and owning the CAD on a team build completed in one semester. Together they reflect the kind of thoughtful, durable engineering work I want to do.</p>
+      <p>Some of these were class projects, some were team efforts, and a few started as side work for communities I care about. Where it was a team, I've said what was mine.</p>
+      <p>Most of them came down to the same problem: reality didn't match the plan. The wind tunnel disagreed with the simulation, the field data needed cleaning before it meant anything, and the gripper took seven prototypes to get right. Working out why is the part I like most.</p>
     </section>
 
     <section class="projects" id="projects">
       <div class="project-group">
-        <h2 class="group-title">Engineering &amp; Data Projects</h2>
+        <h2 class="group-title">Engineering Projects</h2>
         <div class="card-grid">
 
-          <a class="card" href="#modal-wpiwa-archive" data-modal="modal-wpiwa-archive">
-            <div class="card-media archive-media" aria-hidden="true">
-              <span class="archive-number">116</span>
-              <span class="archive-label">years of radio history</span>
+          <a class="card" href="#modal-peepr" data-modal="modal-peepr">
+            <div class="card-media"><img src="Images/peepr_phobos.webp" alt="" loading="lazy" decoding="async"></div>
+            <div class="card-body">
+              <span class="eyebrow">Spacecraft design</span>
+              <h3>PEEPR: Phobos Mission Design</h3>
+              <p>A 1,433 kg all-electric probe that reaches Phobos on one 5 kW Hall thruster. I owned the CAD, configuration, and launch vehicle trade (team project).</p>
             </div>
+            <span class="card-cta">Read the case study <span aria-hidden="true">&#8594;</span></span>
+          </a>
+
+          <a class="card" href="#modal-ae3120" data-modal="modal-ae3120">
+            <div class="card-media"><img src="Images/ae3120_mdp_card.webp" alt="" loading="lazy" decoding="async"></div>
+            <div class="card-body">
+              <span class="eyebrow">Aerodynamics &amp; testing</span>
+              <h3>MAV Airfoil Design &amp; Wind Tunnel Testing</h3>
+              <p>A reflexed airfoil we designed in XFLR5, 3D printed, and tested in the wind tunnel. It beat its lift targets by a wide margin (team project).</p>
+            </div>
+            <span class="card-cta">Read the case study <span aria-hidden="true">&#8594;</span></span>
+          </a>
+
+          <a class="card" href="#modal-mqp" data-modal="modal-mqp">
+            <div class="card-media"><img src="Images/mqp_hangar.webp" alt="" loading="lazy" decoding="async"></div>
+            <div class="card-body">
+              <span class="eyebrow">Capstone · In progress</span>
+              <h3>F9F Panther &amp; Cougar MQP</h3>
+              <p>Analyzing the New England Air Museum's F9F Panther and comparing it with its swept-wing successor, the Cougar, plus a 3D model of the museum's hangar (team project).</p>
+            </div>
+            <span class="card-cta">Read the case study <span aria-hidden="true">&#8594;</span></span>
+          </a>
+
+          <a class="card" href="#modal-wpiwa-archive" data-modal="modal-wpiwa-archive">
+            <div class="card-media"><img src="Images/wpiwa_radio_1960s.webp" alt="" loading="lazy" decoding="async"></div>
             <div class="card-body">
               <span class="eyebrow">Digital preservation</span>
               <h3>WPIWA QSL Archive Migration</h3>
@@ -146,6 +174,103 @@
   <!-- Project pop-ups. Each is a native <dialog>; main.js opens them from
        the matching data-modal card and mirrors the id in the URL hash. -->
 
+  <dialog class="modal" id="modal-peepr" aria-labelledby="modal-peepr-title">
+    <div class="modal-panel">
+      <button class="icon-btn modal-close" type="button" aria-label="Close">&times;</button>
+      <p class="eyebrow">Spacecraft &amp; mission design · AE4520, WPI</p>
+      <h2 id="modal-peepr-title">PEEPR: Phobos Electric Expeditionary Probe for Reconnaissance</h2>
+      <div class="impact-grid" aria-label="Mission at a glance">
+        <div class="impact"><strong>1,433 kg</strong><span>spacecraft at launch</span></div>
+        <div class="impact"><strong>2.63 km/s</strong><span>of &Delta;V, all electric</span></div>
+        <div class="impact"><strong>~3 years</strong><span>launch to end of Phobos science</span></div>
+      </div>
+      <div class="modal-text">
+        <p>The assignment: get a HiRISE-class camera to Mars, survey from Mars orbit, then move out to a trailing orbit near Phobos for close-range science. Our team of four set two rules early. Every maneuver after launch would be electric, and nothing would fly that hadn't flown before (TRL 9 minimum).</p>
+        <p>A Falcon 9 with drone-ship recovery sends the probe straight toward Mars (C3 of 8.66 km²/s²) with a 64% mass margin, for about $74M. Return-to-site recovery came up 30% short, and a Vulcan VC2 would have cost roughly $110M for capacity we didn't need.</p>
+        <p>At Mars, a single Safran PPS&reg;5000 Hall thruster running at 5 kW and 1,850 s I<sub>sp</sub> handles capture, circularization, and the transfer to Phobos: 2,631 m/s over about 186 days of cumulative thrusting, on 213 kg of xenon held in three custom titanium tanks. Two roll-out solar wings, 79 m² in total, cover the 5.4 kW peak load.</p>
+        <p>The mission calls for 256 separate 180° slews, which would keep reaction wheels constantly saturated. Instead, six MR-111C hydrazine thrusters fire in coupled pairs. Each slew is a 0.65 s burn, a ten-minute coast, and a 0.65 s stop, and the whole mission's slews use less than a kilogram of hydrazine.</p>
+      </div>
+      <div class="modal-cols">
+        <div>
+          <strong>What I owned</strong>
+          <ul>
+            <li>Full spacecraft CAD in Onshape, stowed and deployed</li>
+            <li>Hexagonal skin-stringer bus and mechanical subsystem</li>
+            <li>Falcon 9 fairing and payload adapter models</li>
+            <li>Moments of inertia for ADCS sizing</li>
+            <li>Launch vehicle trade and propulsion/ADCS schematics</li>
+            <li>Blender renders for the final presentation</li>
+          </ul>
+        </div>
+        <div>
+          <strong>Key hardware</strong>
+          <ul>
+            <li>Safran PPS&reg;5000 Hall thruster (TRL 9)</li>
+            <li>3&times; Ti-6Al-4V xenon tanks at 1,000 psia</li>
+            <li>GaInP/GaAs/Ge roll-out solar arrays + Li-ion battery</li>
+            <li>6&times; MR-111C hydrazine ACS thrusters</li>
+            <li>HiRISE camera payload</li>
+          </ul>
+        </div>
+      </div>
+      <div class="modal-images cols-3">
+        <button class="zoom" type="button"><img src="Images/peepr_phobos.webp" alt="Render of the PEEPR spacecraft near Phobos with Mars in the background" loading="lazy"></button>
+        <button class="zoom" type="button"><img src="Images/peepr_earth.webp" alt="Render of PEEPR with solar arrays deployed above Earth" loading="lazy"></button>
+        <button class="zoom" type="button"><img src="Images/peepr_departure.webp" alt="Render of PEEPR with its Hall thruster firing, Earth and the Sun in view" loading="lazy"></button>
+      </div>
+      <p class="modal-caption">Blender renders I made for the final presentation.</p>
+      <div class="modal-images cols-3">
+        <button class="zoom plot" type="button"><img src="Images/peepr_launch.webp" alt="CAD of PEEPR stowed inside the Falcon 9 fairing, beside the stowed spacecraft" loading="lazy"></button>
+        <button class="zoom plot" type="button"><img src="Images/peepr_acs.webp" alt="CAD of the deployed spacecraft with hydrazine thruster plume cones" loading="lazy"></button>
+        <button class="zoom plot" type="button"><img src="Images/peepr_pps_schematic.webp" alt="Schematic of the three xenon tanks, regulators and valves feeding the Hall thruster" loading="lazy"></button>
+      </div>
+      <p class="modal-caption">From the report, all my CAD and diagrams: launch configuration in the Falcon 9 fairing, the deployed spacecraft with ACS thruster plumes, and the xenon feed system. Team project, four students. AE4520 Spacecraft and Mission Design, WPI, December 2026.</p>
+    </div>
+  </dialog>
+
+  <dialog class="modal" id="modal-ae3120" aria-labelledby="modal-ae3120-title">
+    <div class="modal-panel">
+      <button class="icon-btn modal-close" type="button" aria-label="Close">&times;</button>
+      <p class="eyebrow">Aerodynamics &amp; testing · AE3120, WPI</p>
+      <h2 id="modal-ae3120-title">MAV Airfoil Design and Wind Tunnel Testing</h2>
+      <div class="impact-grid" aria-label="Results against requirements">
+        <div class="impact"><strong>1.61</strong><span>max lift coefficient (1.08 needed)</span></div>
+        <div class="impact"><strong>0.85</strong><span>lift coefficient at 5° cruise (0.63 needed)</span></div>
+        <div class="impact"><strong>240,000</strong><span>Reynolds number, matched in the tunnel</span></div>
+      </div>
+      <div class="modal-text">
+        <p>We designed a wing section for a small drone flying near Qaanaaq, Greenland. Starting from a NACA 22012 in XFLR5, we added camber and a reflexed trailing edge until it hit the lift and pitching-moment targets, then 3D printed it and tested it on the wind tunnel's force balance at flight Reynolds number.</p>
+        <p>It beat both lift targets with room to spare. The pitching moment missed, but the data showed why: it was measured about the balance mount instead of the quarter chord, so the fix is in the math, not the airfoil.</p>
+        <p>An earlier lab on a NACA 4412 went the other way, with the tunnel reading 30–45% below XFLR5. Between the two, the takeaway was simple: don't trust a simulated stall number until you've tested it.</p>
+      </div>
+      <div class="modal-images cols-2">
+        <button class="zoom" type="button"><img src="Images/ae3120_mdp_tunnel.webp" alt="3D-printed reflexed airfoil mounted in the wind tunnel test section" loading="lazy"></button>
+        <button class="zoom plot" type="button"><img src="Images/ae3120_mdp_cl_cm.webp" alt="Lift and quarter-chord moment coefficients versus angle of attack, experiment against XFLR5" loading="lazy"></button>
+        <button class="zoom plot" type="button"><img src="Images/ae3120_cl_alpha.webp" alt="NACA 4412 lift coefficient versus angle of attack, wind tunnel against XFLR5" loading="lazy"></button>
+        <button class="zoom plot" type="button"><img src="Images/ae3120_cp_8deg.webp" alt="NACA 4412 pressure distribution at 8 degrees angle of attack" loading="lazy"></button>
+      </div>
+      <p class="modal-caption">The printed airfoil in the tunnel, its lift and moment curves, and the NACA 4412 lab results (orange: tunnel, blue: XFLR5). Team projects, five students. AE3120, WPI, 2026.</p>
+    </div>
+  </dialog>
+
+  <dialog class="modal" id="modal-mqp" aria-labelledby="modal-mqp-title">
+    <div class="modal-panel">
+      <button class="icon-btn modal-close" type="button" aria-label="Close">&times;</button>
+      <p class="eyebrow">Capstone (MQP) · In progress · New England Air Museum</p>
+      <h2 id="modal-mqp-title">Grumman F9F Panther &amp; Cougar MQP</h2>
+      <div class="modal-text">
+        <p>The F9F Panther was Grumman's first jet fighter, and it flew most of the Navy's combat missions in Korea. Once the swept-wing MiG-15 showed up, Grumman swept the Panther's wings, gave it a more powerful engine, and called it the F9F Cougar.</p>
+        <p>Our capstone team, working with the New England Air Museum, is analyzing the museum's Panther and comparing it with the F9F-8 Cougar. That means CAD models of both aircraft, an analysis of the Panther's J42 engine, CFD in Ansys Fluent, and structural analysis. Alongside that, we're building a 3D model of the museum's civil hangar.</p>
+        <p>I led the hangar modeling subteam this fall, which has since moved from Vectorworks to Blender. The render below comes from that model. Many of the museum's aircraft had no usable 3D models, so we scanned its scale models with a Revopoint POP 2 and checked them against laser measurements. I also modeled the Cougar's tail in CAD and hand-corrected the historical engine data tables our engine analysis relies on.</p>
+        <p>The scans we have are good enough to work with, so the remaining aircraft are being modeled directly. Next term: more engine analysis, CFD in Ansys Fluent, and an animated walkthrough of the hangar.</p>
+      </div>
+      <div class="modal-images">
+        <button class="zoom wide" type="button"><img src="Images/mqp_hangar.webp" alt="Blender render of the museum's civil hangar model with scanned aircraft" loading="lazy"></button>
+      </div>
+      <p class="modal-caption">Blender render of the civil hangar model. Team project, in progress.</p>
+    </div>
+  </dialog>
+
   <dialog class="modal" id="modal-wpiwa-archive" aria-labelledby="modal-wpiwa-archive-title">
     <div class="modal-panel">
       <button class="icon-btn modal-close" type="button" aria-label="Close">&times;</button>
@@ -160,6 +285,10 @@
         <p>I am digitizing more than 8,000 historical QSL cards and contact receipts from the WPI Wireless Association's 116-year analog archive.</p>
         <p>A consistent processing workflow preserves the collection as a durable, maintainable digital resource while retaining its connection to the original records.</p>
       </div>
+      <div class="modal-images">
+        <button class="zoom wide" type="button"><img src="Images/wpiwa_radio_1960s.webp" alt="A student operating the WPI radio club station in the 1960s" loading="lazy"></button>
+      </div>
+      <p class="modal-caption">A student at the radio club station, 1960s. WPI Historical Images, Archives &amp; Special Collections, George C. Gordon Library (<a href="https://digital.wpi.edu/concern/generic_works/5712m7954" target="_blank" rel="noopener">source</a>, CC BY-NC 4.0).</p>
     </div>
   </dialog>
 
