@@ -1,146 +1,99 @@
-<!DOCTYPE html>
-<html lang="en">
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<html>
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Thomas Joubran, aerospace engineering undergraduate at WPI. Engineering portfolio and astrophotography.">
-  <meta name="theme-color" content="#000000">
-  <title>Thomas Joubran</title>
-  <link rel="stylesheet" href="css/style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>~*~ Thomas Joubran's Home Page ~*~</title>
+<meta name="description" content="Thomas Joubran's home page, as it would have looked in 1997.">
+<style>blink{animation:blink 1s steps(1) infinite}@keyframes blink{50%{visibility:hidden}}img.t{cursor:pointer;border-color:#00FFFF}.ticker{overflow:hidden;white-space:nowrap}.ticker span{display:inline-block;padding-left:100%;animation:ticker 45s linear infinite}.ticker:hover span{animation-play-state:paused}@keyframes ticker{to{transform:translateX(-100%)}}#viewer{display:none;position:fixed;top:0;left:0;right:0;bottom:0;background:rgba(0,0,16,.88);text-align:center;padding-top:6vh;cursor:pointer;z-index:9}#viewer img{max-width:92vw;max-height:78vh;border:3px ridge #C0C0C0;background:#fff}</style>
 </head>
-<body>
-  <header class="site-header">
-    <nav class="nav" aria-label="Primary">
-      <button id="menu-btn" class="menu-btn" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="primary-nav">&#9776;</button>
-      <ul class="nav-links" id="primary-nav">
-        <li><a href="#hero">Home</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#gallery">Gallery</a></li>
-        <li><a href="portfolio.html">Portfolio</a></li>
-        <li><a href="transits.html">Transits</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-    </nav>
-  </header>
-
-  <main>
-    <section id="hero" class="hero">
-      <h1>Thomas Joubran</h1>
-      <p class="hero-lead">Astronautical Engineering Undergraduate at WPI</p>
-      <div class="hero-actions">
-        <a class="button button-primary" href="portfolio.html">View engineering portfolio</a>
-        <a class="button" href="#gallery">See the astrophotography</a>
-      </div>
-      <a class="scroll-arrow" id="scroll-arrow" href="#about" aria-label="Continue to About">
-        <svg width="48" height="48" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-          <path d="M12 16l-6-6h12z" fill="currentColor" />
-        </svg>
-      </a>
-    </section>
-
-    <section id="about" class="about">
-      <h2 class="section-title">About</h2>
-      <p>Thomas is an undergraduate student at Worcester Polytechnic Institute pursuing a B.S. in Aerospace Engineering and graduating May 2027.</p>
-      <p>He is passionate about space exploration and technology, with a technical focus on space systems, Earth observation, remote sensing, GIS, and imaging systems. He is actively involved in projects spanning aerospace engineering, science, STEM outreach, and astronomy.</p>
-    </section>
-
-    <section id="work" class="work-band">
-      <div class="section-heading">
-        <p class="eyebrow">Engineering portfolio</p>
-        <h2 class="section-title">Projects and case studies</h2>
-        <p>Remote sensing and GIS, embedded systems, mechanical design, digital preservation, and hands-on fabrication, each with the write-up, images, and outcome.</p>
-      </div>
-      <a class="button button-primary" href="portfolio.html">Open the portfolio</a>
-    </section>
-
-    <section id="gallery" class="gallery">
-      <div class="section-heading">
-        <p class="eyebrow">Astrophotography</p>
-        <h2 class="section-title">Deep sky and solar</h2>
-        <p>Celestial objects captured through telescope setup, alignment, calibration, and patient imaging sessions. Select any image to view it full size.</p>
-      </div>
-
-      <div class="gallery-grid" data-gallery>
-        <button class="gallery-item" type="button" data-full="Images/gallery/eagle-nebula.webp" data-meta="M16 · Emission nebula · Serpens">
-          <span class="gallery-media"><img src="Images/gallery/eagle-nebula-thumb.webp" alt="" width="720" height="720" loading="lazy" decoding="async"></span>
-          <span class="gallery-caption"><strong>Eagle Nebula</strong><span>M16 · Emission nebula</span></span>
-        </button>
-        <button class="gallery-item" type="button" data-full="Images/gallery/whirlpool-galaxy.webp" data-meta="M51 · Spiral galaxy · Canes Venatici">
-          <span class="gallery-media"><img src="Images/gallery/whirlpool-galaxy-thumb.webp" alt="" width="720" height="720" loading="lazy" decoding="async"></span>
-          <span class="gallery-caption"><strong>Whirlpool Galaxy</strong><span>M51 · Spiral galaxy</span></span>
-        </button>
-        <button class="gallery-item" type="button" data-full="Images/gallery/dumbbell-nebula.webp" data-meta="M27 · Planetary nebula · Vulpecula">
-          <span class="gallery-media"><img src="Images/gallery/dumbbell-nebula-thumb.webp" alt="" width="720" height="720" loading="lazy" decoding="async"></span>
-          <span class="gallery-caption"><strong>Dumbbell Nebula</strong><span>M27 · Planetary nebula</span></span>
-        </button>
-        <button class="gallery-item" type="button" data-full="Images/gallery/bodes-galaxy.webp" data-meta="M81 · Spiral galaxy · Ursa Major">
-          <span class="gallery-media"><img src="Images/gallery/bodes-galaxy-thumb.webp" alt="" width="720" height="720" loading="lazy" decoding="async"></span>
-          <span class="gallery-caption"><strong>Bode's Galaxy</strong><span>M81 · Spiral galaxy</span></span>
-        </button>
-        <button class="gallery-item" type="button" data-full="Images/gallery/total-solar-eclipse.webp" data-meta="Totality · Solar eclipse">
-          <span class="gallery-media"><img src="Images/gallery/total-solar-eclipse-thumb.webp" alt="" width="720" height="720" loading="lazy" decoding="async"></span>
-          <span class="gallery-caption"><strong>Total Solar Eclipse</strong><span>Totality</span></span>
-        </button>
-        <button class="gallery-item" type="button" data-full="Images/gallery/partial-solar-eclipse.webp" data-meta="Partial phase · Solar eclipse">
-          <span class="gallery-media"><img src="Images/gallery/partial-solar-eclipse-thumb.webp" alt="" width="720" height="720" loading="lazy" decoding="async"></span>
-          <span class="gallery-caption"><strong>Partial Solar Eclipse</strong><span>Partial phase</span></span>
-        </button>
-        <button class="gallery-item" type="button" data-full="Images/gallery/pleiades.webp" data-meta="M45 · Open cluster · Taurus">
-          <span class="gallery-media"><img src="Images/gallery/pleiades-thumb.webp" alt="" width="720" height="720" loading="lazy" decoding="async"></span>
-          <span class="gallery-caption"><strong>Pleiades</strong><span>M45 · Open cluster</span></span>
-        </button>
-        <button class="gallery-item" type="button" data-full="Images/gallery/crescent-nebula.webp" data-meta="NGC 6888 · Emission nebula · Cygnus">
-          <span class="gallery-media"><img src="Images/gallery/crescent-nebula-thumb.webp" alt="" width="720" height="720" loading="lazy" decoding="async"></span>
-          <span class="gallery-caption"><strong>Crescent Nebula</strong><span>NGC 6888 · Emission nebula</span></span>
-        </button>
-      </div>
-
-      <div class="gear" id="gear">
-        <div>
-          <div class="gear-heading">
-            <h3>Gear</h3>
-            <p>Current astrophotography setup</p>
-          </div>
-          <table class="gear-list">
-            <tbody>
-              <tr><th class="gear-type" scope="row">Optical tube</th><td class="gear-name">Celestron C8</td></tr>
-              <tr><th class="gear-type" scope="row">Wide-field optics</th><td class="gear-name">HyperStar <small>For nebula season</small></td></tr>
-              <tr><th class="gear-type" scope="row">Mount</th><td class="gear-name">EQ6-R Pro</td></tr>
-              <tr><th class="gear-type" scope="row">Control</th><td class="gear-name">ASIAIR Mini</td></tr>
-              <tr><th class="gear-type" scope="row">Main camera</th><td class="gear-name">ZWO ASI533MC Pro</td></tr>
-              <tr><th class="gear-type" scope="row">Guide scope</th><td class="gear-name">SVBONY 275 mm Guide Scope</td></tr>
-              <tr><th class="gear-type" scope="row">Guide camera</th><td class="gear-name">ZWO ASI120MM Mini</td></tr>
-            </tbody>
-          </table>
-        </div>
-        <figure class="gear-photo">
-          <img src="Images/telescopes.jpg" alt="My telescope setup beneath the night sky" width="2160" height="2882" loading="lazy" decoding="async">
-        </figure>
-      </div>
-    </section>
-
-    <section id="contact" class="contact">
-      <div class="section-heading">
-        <p class="eyebrow">Contact</p>
-        <h2 class="section-title">Get in touch</h2>
-        <p>Open to internships, research, and conversations about space systems, remote sensing, and imaging.</p>
-      </div>
-      <div class="contact-actions">
-        <a class="button button-primary" href="mailto:tjoubran@wpi.edu">tjoubran@wpi.edu</a>
-        <a class="button" href="https://www.linkedin.com/in/thomas-joubran" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
-          LinkedIn
-        </a>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <p>Thomas Joubran &middot; <span data-year></span></p>
-    <p class="time-machine"><a href="/old/">time machine</a></p>
-  </footer>
-
-  <script defer src="js/main.js"></script>
-  <script defer src="js/gallery.js"></script>
+<body background="/old/img/stars.png" bgcolor="#000010" text="#E8E8E8" link="#00FFFF" vlink="#FF80FF" alink="#FF0000">
+<a name="top"></a><table width="100%" cellpadding="6" cellspacing="0" border="1" bgcolor="#C0C0C0"><tr><td align="center"><font face="Arial" size="2" color="#000000">You are viewing the 1997 edition of this site. <b><a href="/modern"><font color="#0000EE">&gt;&gt; Enter the 2026 site &lt;&lt;</font></a></b></font></td></tr></table><br><center>
+<img src="/old/img/globe.gif" alt="spinning globe" align="middle">&nbsp;<font face="Arial Black, Impact, Arial" size="6" color="#FFFF00">Thomas Joubran's Home Page</font>&nbsp;<img src="/old/img/globe.gif" alt="spinning globe" align="middle">
+<br><font face="Comic Sans MS, cursive" size="4" color="#00FF00"><i>Astronautical Engineering Undergraduate at WPI</i></font><br><br>
+<table width="640" style="max-width:100%;table-layout:fixed" cellpadding="3" cellspacing="0" border="0"><tr><td bgcolor="#000080"><div class="ticker"><span><font face="Courier New, monospace" color="#FFFF00">*** Welcome to my corner of cyberspace! *** NEW: Phobos spacecraft, MAV airfoil, and my MQP! ***</font></span></div></td></tr></table><br>
+<img src="/old/img/divider.gif" alt="divider" width="480" height="6" style="max-width:100%"><br><br>
+<table border="2" cellpadding="5" cellspacing="2" bgcolor="#202060"><tr><td align="center"><font face="Arial" size="2"><b><a href="/modern">2026 Site</a></b></font></td><td align="center"><font face="Arial" size="2"><b><a href="#about">About Me</a></b></font></td><td align="center"><font face="Arial" size="2"><b><a href="#projects">Projects</a></b></font></td><td align="center"><font face="Arial" size="2"><b><a href="#hobbies">Hobbies</a></b></font></td><td align="center"><font face="Arial" size="2"><b><a href="#gallery">Astrophotography</a></b></font></td><td align="center"><font face="Arial" size="2"><b><a href="/transits.html">Transits</a></b></font></td><td align="center"><font face="Arial" size="2"><b><a href="#contact">E-mail Me</a></b></font></td></tr></table>
+<br><font face="Arial" size="2" color="#C0C0C0">Tip: click on any picture to see it bigger!</font></center><br>
+<center><table width="660" cellpadding="8" border="0"><tr><td><font face="Times New Roman, serif" size="3">
+<a name="about"></a><br><table width="100%" cellpadding="3" cellspacing="0" border="0"><tr><td bgcolor="#000080"><font face="Arial Black, Arial" size="5" color="#FFFF00">About Me</font></td></tr></table>
+<p>Senior at WPI studying aerospace engineering, graduating May 2027. Mostly into space systems, remote sensing, imaging, and (obviously) astrophotography.</p>
+<br><table width="100%" cellpadding="3" cellspacing="0" border="0"><tr><td bgcolor="#000080"><font face="Arial Black, Arial" size="5" color="#FFFF00">My Mission Statement</font></td></tr></table>
+<p>Exploration is the most natural thing humans do. Someday I'd like to see the whole Earth with my own eyes, and maybe stand on Mars. Until then, I build things.</p>
+<p>Clear skies,<br>Thomas</p><font face="Arial" size="2" color="#9999CC">______________________<br><i>Celestron C8 &middot; HyperStar &middot; EQ6-R Pro &middot; ASIAIR Mini &middot; ZWO ASI533MC Pro</i></font><br>
+<br><table width="100%" cellpadding="3" cellspacing="0" border="0"><tr><td bgcolor="#000080"><font face="Arial Black, Arial" size="5" color="#FFFF00">A note before the projects</font></td></tr></table>
+<p>Mix of class, team, and personal projects. Team efforts are marked, and I've said which part was mine.</p>
+<a name="projects"></a><br><table width="100%" cellpadding="3" cellspacing="0" border="0"><tr><td bgcolor="#000080"><font face="Arial Black, Arial" size="5" color="#FFFF00"><img src="/old/img/rocket.gif" alt="rocket" align="middle" height="40"> Engineering Projects</font></td></tr></table>
+<hr size="1" noshade><a name="peepr"></a><h3><font face="Arial" color="#00FF00">PEEPR: Phobos Electric Expeditionary Probe for Reconnaissance</font> <img src="/old/img/new.gif" alt="NEW!" align="middle"></h3>
+<font size="2" color="#AAAAFF">Spacecraft &amp; mission design · AE4520, WPI</font>
+<p>Just wrapped a spacecraft design project for class and figured I'd share. It's a Phobos probe that does everything after launch on one Safran PPS5000 Hall thruster (5 kW, ~1,850 s Isp). A Falcon 9 throws it at Mars, then ~186 days of thrusting on 213 kg of xenon gets it out to Phobos. I did the CAD, the launch vehicle trade, and the renders below. Team of four.</p>
+<center><img class="t" src="/old/img/t_peepr_phobos.gif" data-big="/old/img/b_peepr_phobos.jpg" alt="Render of the PEEPR spacecraft near Phobos with Mars in the background" title="Click to enlarge!" width="110" height="62" border="1" hspace="4" vspace="4" align="top" loading="lazy"><img class="t" src="/old/img/t_peepr_earth.gif" data-big="/old/img/b_peepr_earth.jpg" alt="Render of PEEPR with solar arrays deployed above Earth" title="Click to enlarge!" width="110" height="62" border="1" hspace="4" vspace="4" align="top" loading="lazy"><img class="t" src="/old/img/t_peepr_departure.gif" data-big="/old/img/b_peepr_departure.jpg" alt="Render of PEEPR with its Hall thruster firing, Earth and the Sun in view" title="Click to enlarge!" width="110" height="62" border="1" hspace="4" vspace="4" align="top" loading="lazy"><img class="t" src="/old/img/t_peepr_launch.gif" data-big="/old/img/b_peepr_launch.jpg" alt="CAD of PEEPR stowed inside the Falcon 9 fairing, beside the stowed spacecraft" title="Click to enlarge!" width="110" height="104" border="1" hspace="4" vspace="4" align="top" loading="lazy"><img class="t" src="/old/img/t_peepr_acs.gif" data-big="/old/img/b_peepr_acs.jpg" alt="CAD of the deployed spacecraft with hydrazine thruster plume cones" title="Click to enlarge!" width="110" height="126" border="1" hspace="4" vspace="4" align="top" loading="lazy"><img class="t" src="/old/img/t_peepr_pps_schematic.gif" data-big="/old/img/b_peepr_pps_schematic.jpg" alt="Schematic of the three xenon tanks, regulators and valves feeding the Hall thruster" title="Click to enlarge!" width="110" height="66" border="1" hspace="4" vspace="4" align="top" loading="lazy"></center>
+<hr size="1" noshade><a name="ae3120"></a><h3><font face="Arial" color="#00FF00">MAV Airfoil Design and Wind Tunnel Testing</font> <img src="/old/img/new.gif" alt="NEW!" align="middle"></h3>
+<font size="2" color="#AAAAFF">Aerodynamics &amp; testing · AE3120, WPI</font>
+<p>Designed a reflexed airfoil for a little drone in XFLR5, 3D printed it, and put it in the wind tunnel at matched Reynolds number (~240k). Max C<sub>l</sub> came in at 1.61 vs. 1.08 needed, so lift is not a problem. The pitching moment looked way off until we realized it was measured about the balance mount, not the quarter chord. An earlier lab on a NACA 4412 went the other way, 30&ndash;45% under XFLR5. Moral: don't trust a simulated stall number until you test it. Team project.</p>
+<center><img class="t" src="/old/img/t_ae3120_mdp_tunnel.gif" data-big="/old/img/b_ae3120_mdp_tunnel.jpg" alt="3D-printed reflexed airfoil mounted in the wind tunnel test section" title="Click to enlarge!" width="110" height="50" border="1" hspace="4" vspace="4" align="top" loading="lazy"><img class="t" src="/old/img/t_ae3120_mdp_cl_cm.gif" data-big="/old/img/b_ae3120_mdp_cl_cm.jpg" alt="Lift and quarter-chord moment coefficients versus angle of attack, experiment against XFLR5" title="Click to enlarge!" width="110" height="66" border="1" hspace="4" vspace="4" align="top" loading="lazy"><img class="t" src="/old/img/t_ae3120_cl_alpha.gif" data-big="/old/img/b_ae3120_cl_alpha.jpg" alt="NACA 4412 lift coefficient versus angle of attack, wind tunnel against XFLR5" title="Click to enlarge!" width="110" height="54" border="1" hspace="4" vspace="4" align="top" loading="lazy"><img class="t" src="/old/img/t_ae3120_cp_8deg.gif" data-big="/old/img/b_ae3120_cp_8deg.jpg" alt="NACA 4412 pressure distribution at 8 degrees angle of attack" title="Click to enlarge!" width="110" height="46" border="1" hspace="4" vspace="4" align="top" loading="lazy"></center>
+<hr size="1" noshade><a name="mqp"></a><h3><font face="Arial" color="#00FF00">Grumman F9F Panther &amp; Cougar MQP</font> <img src="/old/img/new.gif" alt="NEW!" align="middle"></h3>
+<font size="2" color="#AAAAFF">Capstone (MQP) · In progress · New England Air Museum</font>
+<p align="center"><img src="/old/img/construction.gif" alt="Under construction"><br><blink><font color="#FF8000" face="Arial"><b>This project is still in progress!</b></font></blink></p>
+<p>Work in progress, so bear with me. Our capstone team is working with the New England Air Museum on their F9F Panther and comparing it with the swept-wing Cougar: CAD of both, J42 engine analysis, CFD in Ansys Fluent, and structural analysis. I led the hangar modeling group (render below) and modeled the Cougar's tail. Next term is more engine analysis, CFD, and a walkthrough animation of the hangar.</p>
+<center><img class="t" src="/old/img/t_mqp_hangar.gif" data-big="/old/img/b_mqp_hangar.jpg" alt="Blender render of the museum&#x27;s civil hangar model with scanned aircraft" title="Click to enlarge!" width="110" height="62" border="1" hspace="4" vspace="4" align="top" loading="lazy"></center>
+<hr size="1" noshade><a name="wpiwa-archive"></a><h3><font face="Arial" color="#00FF00">WPIWA QSL Archive Digital Migration</font></h3>
+<font size="2" color="#AAAAFF">Digital preservation · WPI Wireless Association</font>
+<p>Slowly digitizing 8,000+ QSL cards from the WPI Wireless Association's 116-year archive. Same workflow for every card so the collection stays usable long after I graduate. Some of these are older than most of us.</p>
+<center><img class="t" src="/old/img/t_wpiwa_radio_1960s.gif" data-big="/old/img/b_wpiwa_radio_1960s.jpg" alt="A student operating the WPI radio club station in the 1960s" title="Click to enlarge!" width="110" height="62" border="1" hspace="4" vspace="4" align="top" loading="lazy"></center>
+<center><font size="2" color="#C0C0C0"><i>Photo: WPI Archives &amp; Special Collections, Gordon Library (<a href="https://digital.wpi.edu/concern/generic_works/5712m7954">source</a>, CC BY-NC 4.0)</i></font></center>
+<hr size="1" noshade><a name="iqp"></a><h3><font face="Arial" color="#00FF00">IQP: Remote Sensing, Excel, and ArcGIS Applications</font></h3>
+<font size="2" color="#AAAAFF">Remote sensing &amp; GIS · Greater Wellington Regional Council</font>
+<p>Spent six months in Wellington, NZ helping the regional council make sense of 5+ years of forest restoration data across five parks (~343 ha). Cleaned up messy contractor survival audits and built an ArcGIS map with survival and mortality pop-ups. Also looked into drones and LiDAR for future monitoring. Team project.</p>
+<center><img class="t" src="/old/img/t_parks_map.gif" data-big="/old/img/b_parks_map.jpg" alt="ArcGIS map of the five regional parks" title="Click to enlarge!" width="110" height="147" border="1" hspace="4" vspace="4" align="top" loading="lazy"><img class="t" src="/old/img/t_QEP.gif" data-big="/old/img/b_QEP.jpg" alt="Queen Elizabeth Park survival data visualization" title="Click to enlarge!" width="110" height="111" border="1" hspace="4" vspace="4" align="top" loading="lazy"></center>
+<hr size="1" noshade><a name="ieee"></a><h3><font face="Arial" color="#00FF00">IEEE Robotics Compliant Gripper</font></h3>
+<font size="2" color="#AAAAFF">Mechanical design · IEEE robotics competition</font>
+<p>Single-motor compliant gripper for an IEEE robotics competition. The trick is a pencil-lead shear pin that snaps on purpose when the motor drives through the drop-off, so the gripper fails instead of the robot. Seven prototypes later, reset time went from 3 minutes to under 1.</p>
+<center><img class="t" src="/old/img/t_gripper_demo.gif" data-big="/old/img/b_gripper_demo.jpg" alt="The compliant gripper picking up game pieces in competition" title="Click to enlarge!" width="110" height="120" border="1" hspace="4" vspace="4" align="top" loading="lazy"><img class="t" src="/old/img/t_gripper_mechanism.gif" data-big="/old/img/b_gripper_mechanism.jpg" alt="CAD model of the compliant gripping mechanism" title="Click to enlarge!" width="110" height="83" border="1" hspace="4" vspace="4" align="top" loading="lazy"><img class="t" src="/old/img/t_gripper_shearpin.gif" data-big="/old/img/b_gripper_shearpin.jpg" alt="CAD model of the shear-pin collar and retainer" title="Click to enlarge!" width="110" height="82" border="1" hspace="4" vspace="4" align="top" loading="lazy"></center>
+<hr size="1" noshade><a name="onair"></a><h3><font face="Arial" color="#00FF00">ESP32 Presence Monitoring System</font></h3>
+<font size="2" color="#AAAAFF">Embedded systems · WPI Wireless Association</font>
+<p>Built an ON AIR sign for our radio club's shack. ESP32 plus a lux sensor with a moving-average filter, a relay for the sign, and status posts to Slack, all in a 3D-printed box. About $30 in parts. Zero false triggers so far and it hasn't gone down once.</p>
+<center><img class="t" src="/old/img/t_onair_bench.gif" data-big="/old/img/b_onair_bench.jpg" alt="Presence monitor on the bench" title="Click to enlarge!" width="110" height="147" border="1" hspace="4" vspace="4" align="top" loading="lazy"><img class="t" src="/old/img/t_onair_enclosure.gif" data-big="/old/img/b_onair_enclosure.jpg" alt="Presence monitor electronics inside the enclosure" title="Click to enlarge!" width="110" height="147" border="1" hspace="4" vspace="4" align="top" loading="lazy"><img class="t" src="/old/img/t_onair_deployed.gif" data-big="/old/img/b_onair_deployed.jpg" alt="Deployed ON AIR sign in the stairwell" title="Click to enlarge!" width="110" height="147" border="1" hspace="4" vspace="4" align="top" loading="lazy"></center>
+<hr size="1" noshade><a name="microhome"></a><h3><font face="Arial" color="#00FF00">Lipscomb University Microhome</font></h3>
+<font size="2" color="#AAAAFF">Fabrication &amp; CAD · Lipscomb University</font>
+<p>Freshman year, a team of 14 of us built a 12&times;7 ft microhome in one semester, running on grid or solar, for families displaced by the 2021 Waverly, TN floods. I was the only CAD modeler. It was delivered and donated to Second Chance Ministries.</p>
+<center><img class="t" src="/old/img/t_microhome_cad.gif" data-big="/old/img/b_microhome_cad.jpg" alt="Microhome CAD design" title="Click to enlarge!" width="110" height="142" border="1" hspace="4" vspace="4" align="top" loading="lazy"><img class="t" src="/old/img/t_microhome_3.gif" data-big="/old/img/b_microhome_3.jpg" alt="Microhome framing under construction" title="Click to enlarge!" width="110" height="147" border="1" hspace="4" vspace="4" align="top" loading="lazy"><img class="t" src="/old/img/t_microhome_1.gif" data-big="/old/img/b_microhome_1.jpg" alt="Microhome build photo" title="Click to enlarge!" width="110" height="147" border="1" hspace="4" vspace="4" align="top" loading="lazy"><img class="t" src="/old/img/t_microhome_2.gif" data-big="/old/img/b_microhome_2.jpg" alt="Microhome build photo" title="Click to enlarge!" width="110" height="73" border="1" hspace="4" vspace="4" align="top" loading="lazy"></center>
+<a name="hobbies"></a><br><table width="100%" cellpadding="3" cellspacing="0" border="0"><tr><td bgcolor="#000080"><font face="Arial Black, Arial" size="5" color="#FFFF00">Interests &amp; Hobbies</font></td></tr></table>
+<h3><font face="Arial" color="#00FF00">Amateur Astrophotography</font></h3>
+<font size="2" color="#AAAAFF">Astrophotography</font>
+<p>Deep sky and solar from a C8 on an EQ6-R Pro. Pictures and the full rig are further down. <a href="#gallery">See the pictures!</a></p>
+<hr size="1" noshade><a name="fireworks"></a><h3><font face="Arial" color="#00FF00">Annual Fireworks Display</font></h3>
+<font size="2" color="#AAAAFF">Pyrotechnics · Since 2018</font>
+<p>Not astronomy, but still looking up. I've run a show over the lake every summer since 2018: about 90 mortars plus 15&ndash;30 cakes, fired remotely from a platform on the water. Consumer-grade only, and I clear the date with the local police chief. Close to 2,000 people showed up last year.</p>
+<center><img class="t" src="/old/img/t_fireworks.gif" data-big="/old/img/b_fireworks.jpg" alt="Fireworks display over the water" title="Click to enlarge!" width="110" height="86" border="1" hspace="4" vspace="4" align="top" loading="lazy"><img class="t" src="/old/img/t_fireworks2.gif" data-big="/old/img/b_fireworks2.jpg" alt="Fireworks shells staged on a dock over the lake before the show" title="Click to enlarge!" width="110" height="82" border="1" hspace="4" vspace="4" align="top" loading="lazy"></center>
+<a name="gallery"></a><br><table width="100%" cellpadding="3" cellspacing="0" border="0"><tr><td bgcolor="#000080"><font face="Arial Black, Arial" size="5" color="#FFFF00">Astrophotography</font></td></tr></table>
+<p>Some of my deep sky and solar shots. Click one to see it bigger.</p>
+<center><table border="1" cellpadding="4" cellspacing="4" bgcolor="#101030"><tr>
+<td align="center" valign="top"><img class="t" src="/old/img/t_eagle-nebula-thumb.gif" data-big="/old/img/b_eagle-nebula.jpg" alt="Eagle Nebula, M16 · Emission nebula · Serpens" title="Click to enlarge!" width="96" height="96" border="1" hspace="4" vspace="4" align="top" loading="lazy"><br><font size="2" face="Arial">Eagle Nebula</font></td>
+<td align="center" valign="top"><img class="t" src="/old/img/t_whirlpool-galaxy-thumb.gif" data-big="/old/img/b_whirlpool-galaxy.jpg" alt="Whirlpool Galaxy, M51 · Spiral galaxy · Canes Venatici" title="Click to enlarge!" width="96" height="96" border="1" hspace="4" vspace="4" align="top" loading="lazy"><br><font size="2" face="Arial">Whirlpool Galaxy</font></td>
+<td align="center" valign="top"><img class="t" src="/old/img/t_dumbbell-nebula-thumb.gif" data-big="/old/img/b_dumbbell-nebula.jpg" alt="Dumbbell Nebula, M27 · Planetary nebula · Vulpecula" title="Click to enlarge!" width="96" height="96" border="1" hspace="4" vspace="4" align="top" loading="lazy"><br><font size="2" face="Arial">Dumbbell Nebula</font></td>
+<td align="center" valign="top"><img class="t" src="/old/img/t_bodes-galaxy-thumb.gif" data-big="/old/img/b_bodes-galaxy.jpg" alt="Bode&#x27;s Galaxy, M81 · Spiral galaxy · Ursa Major" title="Click to enlarge!" width="96" height="96" border="1" hspace="4" vspace="4" align="top" loading="lazy"><br><font size="2" face="Arial">Bode&#x27;s Galaxy</font></td>
+</tr><tr>
+<td align="center" valign="top"><img class="t" src="/old/img/t_total-solar-eclipse-thumb.gif" data-big="/old/img/b_total-solar-eclipse.jpg" alt="Total Solar Eclipse, Totality · Solar eclipse" title="Click to enlarge!" width="96" height="96" border="1" hspace="4" vspace="4" align="top" loading="lazy"><br><font size="2" face="Arial">Total Solar Eclipse</font></td>
+<td align="center" valign="top"><img class="t" src="/old/img/t_partial-solar-eclipse-thumb.gif" data-big="/old/img/b_partial-solar-eclipse.jpg" alt="Partial Solar Eclipse, Partial phase · Solar eclipse" title="Click to enlarge!" width="96" height="96" border="1" hspace="4" vspace="4" align="top" loading="lazy"><br><font size="2" face="Arial">Partial Solar Eclipse</font></td>
+<td align="center" valign="top"><img class="t" src="/old/img/t_pleiades-thumb.gif" data-big="/old/img/b_pleiades.jpg" alt="Pleiades, M45 · Open cluster · Taurus" title="Click to enlarge!" width="96" height="96" border="1" hspace="4" vspace="4" align="top" loading="lazy"><br><font size="2" face="Arial">Pleiades</font></td>
+<td align="center" valign="top"><img class="t" src="/old/img/t_crescent-nebula-thumb.gif" data-big="/old/img/b_crescent-nebula.jpg" alt="Crescent Nebula, NGC 6888 · Emission nebula · Cygnus" title="Click to enlarge!" width="96" height="96" border="1" hspace="4" vspace="4" align="top" loading="lazy"><br><font size="2" face="Arial">Crescent Nebula</font></td>
+</tr></table></center>
+<h3><font face="Arial" color="#00FF00">My Gear</font></h3>
+<table border="1" cellpadding="3" cellspacing="0" bgcolor="#202040"><tr><td><font face="Arial" size="2" color="#AAAAFF">Optical tube</font></td><td><font face="Arial" size="2">Celestron C8</font></td></tr><tr><td><font face="Arial" size="2" color="#AAAAFF">Wide-field optics</font></td><td><font face="Arial" size="2">HyperStar For nebula season</font></td></tr><tr><td><font face="Arial" size="2" color="#AAAAFF">Mount</font></td><td><font face="Arial" size="2">EQ6-R Pro</font></td></tr><tr><td><font face="Arial" size="2" color="#AAAAFF">Control</font></td><td><font face="Arial" size="2">ASIAIR Mini</font></td></tr><tr><td><font face="Arial" size="2" color="#AAAAFF">Main camera</font></td><td><font face="Arial" size="2">ZWO ASI533MC Pro</font></td></tr><tr><td><font face="Arial" size="2" color="#AAAAFF">Guide scope</font></td><td><font face="Arial" size="2">SVBONY 275 mm Guide Scope</font></td></tr><tr><td><font face="Arial" size="2" color="#AAAAFF">Guide camera</font></td><td><font face="Arial" size="2">ZWO ASI120MM Mini</font></td></tr></table>
+<a name="contact"></a><br><table width="100%" cellpadding="3" cellspacing="0" border="0"><tr><td bgcolor="#000080"><font face="Arial Black, Arial" size="5" color="#FFFF00">E-mail Me!</font></td></tr></table>
+<p>Open to internships, research, or just talking space systems and imaging.</p>
+<center><a href="mailto:tjoubran@wpi.edu"><img src="/old/img/mail.gif" alt="e-mail" border="0" align="middle"></a> <font face="Arial" size="4"><b><a href="mailto:tjoubran@wpi.edu">tjoubran@wpi.edu</a></b></font><br><br><font face="Arial" size="2">[ <a href="https://www.linkedin.com/in/thomas-joubran">LinkedIn</a> | <a href="#top">Back to Top</a> ]</font></center>
+</font></td></tr></table></center>
+<center><br><img src="/old/img/divider.gif" alt="divider" width="480" height="6" style="max-width:100%"><br><br>
+<img src="/old/img/btn_astra.gif" alt="Ad astra!">
+<br><br><font face="Arial" size="1" color="#808080">Last updated 12/16/26 &middot; &copy; Thomas Joubran &middot; This page is best viewed with your monitor turned on.</font></center>
+<div id="viewer"><img id="vimg" alt=""><br><font face="Arial" size="2" color="#FFFF00"><span id="vcap"></span><br>[ click anywhere to close ]</font></div>
+<script>
+var v=document.getElementById('viewer'),vi=document.getElementById('vimg'),vc=document.getElementById('vcap');
+document.querySelectorAll('img.t').forEach(function(t){t.onclick=function(){vi.src=t.getAttribute('data-big');vc.textContent=t.alt;v.style.display='block';};});
+v.onclick=function(){v.style.display='none';vi.src='';};
+document.onkeydown=function(e){if(e.key==='Escape')v.onclick();};
+</script>
 </body>
 </html>

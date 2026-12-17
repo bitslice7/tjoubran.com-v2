@@ -1,0 +1,4 @@
+# The 1997 edition is the homepage (index.html); the modern homepage lives at /modern.
+/modern  /modern.html  200
+# Old links to the 1997 page
+/old     /             301
